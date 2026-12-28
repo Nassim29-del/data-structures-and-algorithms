@@ -24,7 +24,7 @@ import java.util.ListIterator;
  * @author Nasim Bidel
  * @version 1.0
  */
-public class Basics {
+public class LinkedListBasics {
 
     public static void main(String[] args) {
 
